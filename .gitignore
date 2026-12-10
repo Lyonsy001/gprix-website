@@ -1,0 +1,6 @@
+.claude/
+.DS_Store
+Thumbs.db
+# The full website being worked on. Kept on this computer only, never uploaded.
+_full-site/
+CLAUDE.md
